@@ -44,7 +44,40 @@ flowchart LR
 <a id="installation"></a>
 ## ⚙️ Installation
 
-**Requirements:** Windows, 64-bit Python 3.12 and a webcam for live tracking.
+### 🚀 Quick Start (Windows)
+
+Getting started with PowerVerse is simple.
+You can run the project without typing any commands.
+
+**Requirements**
+- Windows 10 or 11
+- Python 3.12 (64-bit)
+- A webcam
+- Internet connection for the first setup
+
+**How to Run**
+
+1. Click the green **Code** button.
+2. Select **Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open the extracted project folder.
+5. Double-click **Run.bat**.
+6. Wait for the initial setup to finish.
+
+Your webcam will open automatically. Show your hands
+to the camera and start exploring the superpowers!
+
+> On the first launch, Run.bat automatically creates
+> a virtual environment and installs the required packages.
+> Future launches will be faster.
+
+Press `I` to view the gesture guide and `Q` to exit.
+
+---
+
+### 💻 Manual Installation (Optional)
+
+If you prefer using the terminal, follow the steps below.
 
 **1. Clone the repository** (or use Code → Download ZIP and extract it).
 
