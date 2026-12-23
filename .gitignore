@@ -1,0 +1,24 @@
+# Local Python environments and editor settings
+.venv/
+venv/
+.vscode/
+.idea/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Personal camera clips and screen recordings
+[Rr]ecordings/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
