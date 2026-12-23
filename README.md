@@ -146,6 +146,3 @@ Passionate about AI, Software Development & Creative Technology.
 
 ---
 
-<p align="center">
-  ⭐ If you enjoy this project, give it a star!
-</p>
