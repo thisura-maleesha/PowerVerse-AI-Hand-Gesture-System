@@ -126,15 +126,23 @@ Click the video window before using these shortcuts.
 - Press `V` to record a demo. Videos are saved in `Recordings/`.
 - The camera feed is processed locally.
 
-## 👨‍💻 Project Development
+## 👨‍💻 Developer
 
-PowerVerse combines AI-powered hand tracking with
-12 interactive visual effects, motion-based gestures,
-two-hand interactions, and real-time performance.
+<div align="center">
 
-**Developed and enhanced by [Thisura Maleesha](https://github.com/thisura-maleesha)**
+### Thisura Maleesha
 
-Based on the original [Gesture Control System](https://github.com/shrutiee26/AI-Superhero-Gesture-Control-System).
+Passionate about AI, Software Development & Creative Technology.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Thisura%20Maleesha-181717?style=for-the-badge&logo=github)](https://github.com/thisura-maleesha)
+
+---
+
+**⚡ Where AI meets imagination.**
+
+⭐ Like this project? Give it a star!
+
+</div>
 
 ---
 
